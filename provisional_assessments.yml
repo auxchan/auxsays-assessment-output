@@ -4,8 +4,8 @@
 schema_version: 1
 rule_version: provisional-assessment-7
 fingerprint_rule: assessment-inputs-2
-generated_at: '2026-12-28T22:44:59Z'
-source_commit: 2244be5412f1ff0b840e9f83f312257f5d386d86
+generated_at: '2026-12-29T02:40:06Z'
+source_commit: 33a325f0b15b054522e13e59919a6acabecc5f7f
 pages:
 - page: blackmagic-davinci|20.3.2|
   fingerprint: sha256:c0cb45ec5ba2ceabc2de58e1759b872175e2b67f45ac0a594243d53ac54f6c71
